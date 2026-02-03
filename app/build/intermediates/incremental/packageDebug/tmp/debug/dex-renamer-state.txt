@@ -1,0 +1,7 @@
+#Tue Feb 03 13:56:54 CST 2026
+base.0=C\:\\Users\\abc\\Desktop\\dev\\Blog\\activity-api\\mapping-app\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.1=C\:\\Users\\abc\\Desktop\\dev\\Blog\\activity-api\\mapping-app\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\4\\classes.dex
+path.0=0/classes.dex
+path.1=4/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex

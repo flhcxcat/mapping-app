@@ -1,0 +1,55 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="moe.zerozerozero.mappingextractor"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="35" />
+10
+11    <!-- Permission to see all apps on Android 11+ -->
+12    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+12-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:6:5-77
+12-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:6:22-74
+13
+14    <!-- Permission to save results to Download folder (Legacy and Scoped storage handle this differently) -->
+15    <uses-permission
+15-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:9:5-108
+16        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+16-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:9:22-78
+17        android:maxSdkVersion="28" />
+17-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:9:79-105
+18
+19    <application
+19-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:11:5-24:19
+20        android:allowBackup="true"
+20-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:12:9-35
+21        android:debuggable="true"
+22        android:extractNativeLibs="true"
+23        android:label="App Mapping Extractor"
+23-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:13:9-46
+24        android:supportsRtl="true"
+24-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:14:9-35
+25        android:theme="@android:style/Theme.DeviceDefault.Light.DarkActionBar" >
+25-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:15:9-79
+26        <activity
+26-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:16:9-23:20
+27            android:name="moe.zerozerozero.mappingextractor.MainActivity"
+27-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:17:13-41
+28            android:exported="true" >
+28-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:18:13-36
+29            <intent-filter>
+29-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:19:13-22:29
+30                <action android:name="android.intent.action.MAIN" />
+30-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:20:17-69
+30-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:20:25-66
+31
+32                <category android:name="android.intent.category.LAUNCHER" />
+32-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:21:17-77
+32-->C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\AndroidManifest.xml:21:27-74
+33            </intent-filter>
+34        </activity>
+35    </application>
+36
+37</manifest>

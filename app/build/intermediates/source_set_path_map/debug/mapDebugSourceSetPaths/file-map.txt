@@ -1,0 +1,7 @@
+moe.zerozerozero.mappingextractor.app-pngs-0 C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\build\generated\res\pngs\debug
+moe.zerozerozero.mappingextractor.app-resValues-1 C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\build\generated\res\resValues\debug
+moe.zerozerozero.mappingextractor.app-packageDebugResources-2 C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+moe.zerozerozero.mappingextractor.app-packageDebugResources-3 C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+moe.zerozerozero.mappingextractor.app-debug-4 C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\build\intermediates\merged_res\debug\mergeDebugResources
+moe.zerozerozero.mappingextractor.app-debug-5 C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\debug\res
+moe.zerozerozero.mappingextractor.app-main-6 C:\Users\abc\Desktop\dev\Blog\activity-api\mapping-app\app\src\main\res
